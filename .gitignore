@@ -1,0 +1,10 @@
+/CODEX-INDEX.local.md
+/private-assets/
+
+.DS_Store
+node_modules/
+/.codex/
+.codex-build/
+.codex-output/
+.kcd-build/
+/COSCon-2026/work/
